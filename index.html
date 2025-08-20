@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+      <link rel="icon" type="image/png" sizes="128x128" href="icon/Dhinesh-logo.png">
+
+</head>
+<body>
+    <main>
+        <div class="changeMode-Div">
+            <button class="changeMode" onclick="location.reload()">Change Game Mode</button>
+        </div>
+        <div class="chooseGameType">
+            <h2>Choose Game Mode</h2>
+            <div>
+            <button id="singlePlayer">Solo Mode</button>
+            <button id="multiPlayer">Duo Mode</button>
+            </div>
+        </div>
+        <div class="gameArea">
+        <h2 class="topic">Let's Play X O</h2>
+        <header id="header">
+            <div class="player player-active" id="xPlayerDisplay" onclick="choosePlayer('X')">
+              X  
+            </div>
+            <h3 class="titleHeader">Choose</h3>
+             <div class="player" id="oPlayerDisplay" onclick="choosePlayer('O')">
+              O 
+            </div>
+        </header>
+
+        <div id="board">
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+            <div class="cell"></div>
+        </div>
+
+        <button id="restartBtn">Restart</button>
+        </div>
+    </main>
+
+
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
